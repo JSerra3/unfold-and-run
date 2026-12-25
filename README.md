@@ -11,6 +11,7 @@ On the screen: double-click the card to change the problem. Click whatever glows
 The console controls:
 - MODE: AUTO or STEP.
 - BACK: undoes a step.
+- NEXT: takes the next step. It lights up green when there is one to take.
 - RESET: starts the problem over. Press it twice in a row to go back to the title screen.
 - COMPLEX: turns on complex answers. Its lamp lights when the problem has some.
 - DISPLAY: switches between a dark and a light screen.
