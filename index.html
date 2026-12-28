@@ -940,7 +940,9 @@ return 1===t.length?t:"{"+(t||" ")+"}"}return this.ctrlSeq+"_"+t(this.ends[Tt].l
   .yt-key.no { opacity: 0.3; }
   .yt-keys.picked .yt-key { opacity: 0; pointer-events: none; transition: opacity 0.3s; }
   .yt-keys.picked .yt-key.on { visibility: hidden; }
-  html.vec .yt button.yt-go { color: var(--th-x) !important; border-color: var(--th-x) !important; font-size: 34px; padding: 0 26px; }
+  /* Building, everything to press is the forward arrow's green (Dec 28, Joey). */
+  html.vec .yt button { color: var(--th-x) !important; border-color: var(--th-x) !important; }
+  html.vec .yt button.yt-go { font-size: 34px; padding: 0 26px; }
   html.vec .yt button:focus-visible { outline: 4px solid var(--th-x); outline-offset: 3px; }
   /* Working back, everything to press is the return arrow's red (Dec 28, Joey). */
   html.vec .yt.undo button { color: var(--th-undo) !important; border-color: var(--th-undo) !important; }
