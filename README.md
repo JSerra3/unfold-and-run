@@ -9,6 +9,7 @@ Start on a problem with a link (this skips the title screen): `?expr=2x%2B8` for
 On the screen: double-click the card to change the problem. Click whatever glows to take the next step, and double-click to run the rest. Double-click INPUT or OUTPUT to type a number. The red orb undoes a step.
 
 The console controls:
+- YOUR TURN: the machine stops before each arrow and asks you for the move, building and working back. A miss gets a hint, and SHOW ME or NEXT gives the step away. Add `&turn=1` to a link to start with it on.
 - MODE: AUTO or STEP.
 - BACK: undoes a step.
 - NEXT: takes the next step. It lights up green when there is one to take.
